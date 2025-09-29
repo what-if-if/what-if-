@@ -1,0 +1,145 @@
+/* Basic Reset and Setup */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Light background */
+    color: #333;
+}
+
+header {
+    background-color: #007bff; /* Blue header */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+main {
+    padding: 20px;
+}
+
+/* --- Images Section Styling --- */
+.images-section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.image-gallery {
+    display: flex; /* Arrange images in a row */
+    overflow-x: auto; /* Enable horizontal scrolling if images overflow */
+    padding: 10px 0;
+    gap: 15px; /* Space between images */
+    /* Add a subtle scrollbar for better visibility */
+    scrollbar-width: thin;
+    scrollbar-color: #007bff #f4f4f9;
+}
+
+.image-card {
+    min-width: 200px; /* Minimum width for each card */
+    height: 150px;
+    background-color: #ccc; /* Placeholder color for images */
+    border: 3px solid #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    font-size: 0.9em;
+    flex-shrink: 0; /* Prevents cards from shrinking too much */
+}
+
+/* --- Input Section Styling --- */
+.input-section {
+    padding: 40px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.input-section h2 {
+    color: #ff6347; /* Tomato color for emphasis */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+#user-input {
+    padding: 10px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #28a745; /* Green button */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* --- Spacer for Scrollability --- */
+.spacer {
+    height: 800px; /* Add significant height to force vertical scrolling */
+    background-color: #e9e9f2;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #666;
+    font-style: italic;
+}
+/* --- New rule to make images fit the card --- */
+.image-card img {
+    width: 100%;       /* Make the image take up the full width of the card */
+    height: 100%;      /* Make the image take up the full height of the card */
+    object-fit: cover; /* Important: ensures the image covers the area without distortion */
+    border-radius: 5px; /* Match the card's border-radius */
+}
+
+/* Update the existing .image-card rule */
+.image-card {
+    min-width: 200px;
+    height: 150px;
+    background-color: transparent; /* Change from grey to transparent */
+    border: 3px solid #ccc; /* Keep a border for definition */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Remove center alignment properties as the img will fill it */
+    display: block; 
+    padding: 0; /* Ensure no padding */
+    flex-shrink: 0;
+    overflow: hidden; /* Ensure image doesn't leak out of rounded corners */
+}
+
+/* Remove or comment out these lines from the original .image-card */
+/*
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    font-size: 0.9em;
+*/

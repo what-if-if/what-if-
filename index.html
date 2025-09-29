@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What If?</title>
+    <!-- Load Tailwind CSS for utility-first styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font for a clean, modern look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Ensure the entire body can scroll if content demands it */
+            min-height: 100vh;
+        }
+        /* Style for the quote cards */
+        .quote-card {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .quote-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<!-- Strict Black and White Theme: Background White, Text Black, Borders Gray -->
+<body class="bg-white text-gray-900">
+
+    <!-- 1. HEADER SECTION: Large and High Contrast -->
+    <header class="sticky top-0 z-10 bg-white border-b border-gray-200 p-6 shadow-sm">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <h1 class="text-5xl font-extrabold tracking-tight uppercase">What If</h1>
+            
+            <!-- UPDATED NAVIGATION WITH X AND INSTAGRAM LINKS -->
+            <nav class="flex items-center space-x-6">
+                <!-- X (Twitter) Link -->
+                <a href="https://x.com/rappai17" target="_blank" class="text-lg font-medium hover:text-gray-600 transition duration-300">
+                    X
+                </a>
+                <!-- Instagram Link -->
+                <a href="https://www.instagram.com/what______if__" target="_blank" class="text-lg font-medium hover:text-gray-600 transition duration-300">
+                    Instagram
+                </a>
+                <!-- Share Question Link -->
+                <a href="#input-area" class="text-lg font-medium hover:text-gray-600 transition duration-300">
+                    Share Your Question
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+
+        <!-- 2. AESTHETIC QUOTES SECTION: Scrollable Content -->
+        <section class="py-16">
+            <h2 class="text-3xl font-semibold mb-10 text-center border-b pb-4 border-gray-200"> 
+                Have questions? Let us know — the site will be updated to reflect your input within 24 hours!
+            </h2>
+            
+            <!-- Grid for quotes, responsive layout -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Quote Card 1 -->
+                <div class="quote-card p-6 border border-gray-200 rounded-xl bg-gray-50/50">
+                    <p class="text-xl italic mb-4">"Will the coin reach 100k mc"</p>
+                    <p class="text-sm font-semibold text-right">- what_if dev</p>
+                </div>
+
+                <!-- Quote Card 2 -->
+                <div class="quote-card p-6 border border-gray-200 rounded-xl bg-gray-50/50">
+                    <p class="text-xl italic mb-4">"What if time moved backward instead of forward for every second object?"</p>
+                    <p class="text-sm font-semibold text-right">- Hypothetical Physicist</p>
+                </div>
+
+                <!-- Quote Card 3 -->
+                <div class="quote-card p-6 border border-gray-200 rounded-xl bg-gray-50/50">
+                    <p class="text-xl italic mb-4">"What if our dreams are just glimpses into alternative, ongoing lives?"</p>
+                    <p class="text-sm font-semibold text-right">- richard</p>
+                </div>
+
+                <!-- Quote Card 4 (Added to ensure more vertical space for scrolling) -->
+                <div class="quote-card p-6 border border-gray-200 rounded-xl bg-gray-50/50">
+                    <p class="text-xl italic mb-4">"What if solana reaches $1000 "</p>
+                    <p class="text-sm font-semibold text-right">- Anatoly Yakovenko</p>
+                </div>
+
+                <!-- Quote Card 5 -->
+                <div class="quote-card p-6 border border-gray-200 rounded-xl bg-gray-50/50">
+                    <p class="text-xl italic mb-4">"What if every single choice you made created a brand new, parallel universe?"</p>
+                    <p class="text-sm font-semibold text-right">- BMtUrCzMu7Uxn9r9ddrhWa8Xoh62vutk</p>
+                </div>
+
+                <!-- Quote Card 6 -->
+                <div class="quote-card p-6 border border-gray-200 rounded-xl bg-gray-50/50">
+                    <p class="text-xl italic mb-4">"What if light had weight, and shadows were its temporary release?"</p>
+                    <p class="text-sm font-semibold text-right">- john</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 3. INPUT BOX SECTION -->
+        <section id="input-area" class="py-16 bg-gray-100 border border-gray-200 rounded-xl p-8 md:p-12 mt-12 mb-20 text-center">
+            <h2 class="text-3xl font-bold mb-4">Contribute Your "What If"</h2>
+            <p class="text-lg text-gray-700 mb-8">Share your wildest, most curious, or most profound hypothetical question with the void.</p>
+            
+            <form onsubmit="handleSubmission(event)" class="max-w-xl mx-auto space-y-4">
+                <input 
+                    type="text" 
+                    id="user-input" 
+                    placeholder="Enter your what if question here..." 
+                    class="w-full p-4 border-2 border-gray-900 rounded-lg text-lg focus:ring-4 focus:ring-gray-900 focus:border-gray-900 transition duration-200"
+                    aria-label="What if input field"
+                >
+                <button 
+                    type="submit" 
+                    class="w-full sm:w-auto px-8 py-3 bg-gray-900 text-white font-bold rounded-lg hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]"
+                >
+                    Submit Thought
+                </button>
+            </form>
+            
+            <!-- Message area for feedback (custom replacement for alert()) -->
+            <div id="feedback-message" class="mt-4 text-sm text-gray-700 h-6"></div>
+        </section>
+
+        <!-- 4. FOOTER/SPACER: Ensures scrollability -->
+        <footer class="text-center py-10 text-gray-500 border-t border-gray-200 mt-20">
+            <p>The two most powerful words in the human language might just be "What if." They are the spark of imagination, the engine of innovation, and the subtle thorn of regret. Every decision we make, every path we choose, instantly creates a shadow universe of paths not taken. But what if this isn't just a psychological quirk or a philosophical musing? What if the phrase "There always exists a question 'What if'" is a fundamental truth—not just about human thought, but about the very structure of reality itself?
+
+This question forces us into a metaphysical loop. If a "what if" can always be asked, does that imply an infinite potentiality, where every conceivable timeline is constantly branching off the one we inhabit? Are we suggesting a reality where uncertainty is the only constant, and where our present moment is merely one arbitrary frame in a boundless film reel of possibility? To explore this is to delve into the deepest waters of philosophy, physics, and psychology, asking whether the unanswered question is, in fact, the unbreakable law of the universe.</p>
+            <div class="h-10"></div> <!-- Extra height for mobile padding -->
+            <p>&copy; 2024 What If? Hypothetical Collective</p>
+        </footer>
+
+    </main>
+    
+    <!-- Simple JavaScript for Input Feedback (No alert()) -->
+    <script>
+        /**
+         * Simple function to handle form submission and provide user feedback
+         * without using alert().
+         */
+        function handleSubmission(event) {
+            event.preventDefault(); // Stop the form from reloading the page
+            const inputField = document.getElementById('user-input');
+            const feedback = document.getElementById('feedback-message');
+            const value = inputField.value.trim();
+
+            if (value) {
+                feedback.textContent = `Thank you for sharing: "${value}". Your thought has been noted!`;
+                feedback.classList.add('text-gray-900', 'font-semibold');
+                inputField.value = ''; // Clear the input field
+            } else {
+                feedback.textContent = "Please enter a thought before submitting.";
+                feedback.classList.remove('text-gray-900', 'font-semibold');
+                feedback.classList.add('text-red-600');
+            }
+
+            // Clear the feedback after 5 seconds
+            setTimeout(() => {
+                feedback.textContent = '';
+                feedback.classList.remove('text-red-600', 'text-gray-900', 'font-semibold');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
